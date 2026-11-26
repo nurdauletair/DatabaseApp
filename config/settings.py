@@ -51,6 +51,8 @@ INSTALLED_APPS = [
     "accounts",
     "performance",
     "reporting",
+    "django.contrib.postgres",
+    "knowledge",
 ]
 
 PERFORMANCE_LAB = os.environ.get("PERFORMANCE_LAB", "0") == "1"
@@ -225,3 +227,15 @@ REPORT_DATABASE = {
 }
 REPORT_REQUESTS_PER_MINUTE = 5
 REPORT_REQUESTS_PER_DAY = 50
+
+
+# Local semantic search: one fixed 384-dimensional model, no model downloads in HTTP requests.
+EMBEDDING_MODEL = "intfloat/multilingual-e5-small"
+EMBEDDING_REVISION = "fd1525a9fd15316a2d503bf26ab031a61d056e98"
+EMBEDDING_PATH = BASE_DIR / ".local-backups" / "models" / "multilingual-e5-small"
+CHUNK_MAX_CHARS = 200
+RAG_MAX_DIST = 0.16361656307179961
+RAG_REQUESTS_PER_DAY = 50
+if DATABASES["default"]["ENGINE"] == "django.db.backends.postgresql":
+    # A clean pgvector-only template lets the application role remain non-superuser.
+    DATABASES["default"]["TEST"] = {"TEMPLATE": os.environ.get("DB_TEST_TEMPLATE", "clinic_vector_template")}

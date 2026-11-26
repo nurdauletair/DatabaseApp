@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Қызметтерді іздеу{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Қызметтерді іздеу</h1><p class="sub">Өзіңізге қажет қызметті сипаттап жазыңыз</p></div><a href="{% url 'knowledge:ask' %}" class="btn btn-secondary">Емхана көмекшісі</a></div>
+<form method="get" class="card knowledge-search"><label for="id_q">{{ form.q.label }}</label><div class="knowledge-search-row">{{ form.q }}<button type="submit">Іздеу</button></div>{{ form.q.errors }}</form>
+{% if error %}<p class="card report-error" role="alert">{{ error }}</p>{% endif %}
+{% if columns %}
+<p class="muted search-note">Әр тәсілдің алғашқы 5 нәтижесі. Мағына бойынша іздеу мен біріктірілген іздеуге ортақ векторлау: {{ embedding_ms|floatformat:1 }} мс. Бағандағы уақыт — іздеудің өзі.</p>
+<div class="search-comparison">
+{% for column in columns %}<section class="card search-column"><h2>{{ column.label }}</h2><p class="muted">{{ column.ms|floatformat:2 }} мс</p><ol class="service-results">
+{% for item in column.items %}<li><h3>{{ item.name }}</h3><p class="muted">{{ item.category }}</p><p>{{ item.description|truncatechars:155 }}</p><strong>{{ item.price|floatformat:0 }} ₸</strong>{% if item.dist != None %}<p class="search-distance">Қашықтық: {{ item.dist|floatformat:3 }}</p>{% endif %}{% if item.rrf %}<p class="search-distance">RRF: {{ item.rrf|floatformat:5 }}</p>{% endif %}</li>{% empty %}<li class="muted">Қызмет табылмады.</li>{% endfor %}
+</ol></section>{% endfor %}</div>
+{% else %}<section class="card knowledge-catalog"><h2>Қызметтер каталогы</h2><p class="muted">Бағалар теңгемен көрсетілген. Қызмет туралы толық ақпаратты тіркеушіден нақтылаңыз.</p><div class="table-wrap"><table><thead><tr><th>Қызмет</th><th>Санаты</th><th class="num">Бағасы</th></tr></thead><tbody>{% for item in services %}<tr><td>{{ item.name }}</td><td>{{ item.category }}</td><td class="num">{{ item.price|floatformat:0 }} ₸</td></tr>{% empty %}<tr><td colspan="3">Каталог әзірге бос.</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+{% endblock %}

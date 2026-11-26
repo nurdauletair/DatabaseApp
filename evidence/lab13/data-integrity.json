@@ -1,0 +1,72 @@
+{
+  "accounts_user": {
+    "count_before": 5,
+    "count_after": 5,
+    "same_count": true,
+    "note": "Normal browser/test-client sign-in updates last_login. No accounts added or removed."
+  },
+  "blog_doctor": {
+    "count_before": 219,
+    "count_after": 219,
+    "same_count": true,
+    "digest_before": "53eb2cef5ad59d6a50f235ed0c7d2131",
+    "digest_after": "53eb2cef5ad59d6a50f235ed0c7d2131",
+    "unchanged": true
+  },
+  "blog_patient": {
+    "count_before": 2031,
+    "count_after": 2031,
+    "same_count": true,
+    "digest_before": "0a427562d81d416cfdc7f89410993f49",
+    "digest_after": "0a427562d81d416cfdc7f89410993f49",
+    "unchanged": true
+  },
+  "blog_diagnosis": {
+    "count_before": 55,
+    "count_after": 55,
+    "same_count": true,
+    "digest_before": "328a69eb1c74155805ee2ab4e1640fff",
+    "digest_after": "328a69eb1c74155805ee2ab4e1640fff",
+    "unchanged": true
+  },
+  "blog_appointment": {
+    "count_before": 20100,
+    "count_after": 20100,
+    "same_count": true,
+    "digest_before": "6d11776819c72815bc49b34224652e77",
+    "digest_after": "6d11776819c72815bc49b34224652e77",
+    "unchanged": true
+  },
+  "blog_appointmentnote": {
+    "count_before": 60000,
+    "count_after": 60000,
+    "same_count": true,
+    "digest_before": "2a16e97ed48eac7af341d7fadd776e9e",
+    "digest_after": "2a16e97ed48eac7af341d7fadd776e9e",
+    "unchanged": true
+  },
+  "blog_appointment_diagnoses": {
+    "count_before": 60198,
+    "count_after": 60198,
+    "same_count": true,
+    "digest_before": "fa12f9a312a0f8c34c34ecd6b31efa1a",
+    "digest_after": "fa12f9a312a0f8c34c34ecd6b31efa1a",
+    "unchanged": true
+  },
+  "blog_patient_doctors": {
+    "count_before": 1,
+    "count_after": 1,
+    "same_count": true,
+    "digest_before": "3d464aa9de8808be21cccbb768806ec4",
+    "digest_after": "3d464aa9de8808be21cccbb768806ec4",
+    "unchanged": true
+  },
+  "reporting_querylog": {
+    "count_before": 14,
+    "count_after": 14,
+    "same_count": true,
+    "digest_before": "21fff3eb77c908d2e0aeba3b0492e5fc",
+    "digest_after": "21fff3eb77c908d2e0aeba3b0492e5fc",
+    "unchanged": true
+  }
+}

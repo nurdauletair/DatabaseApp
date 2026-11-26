@@ -1,0 +1,171 @@
+[
+  {
+    "id": 1,
+    "group": "base16",
+    "question": "ЭКГ қызметін іздеп жүрмін",
+    "relevant": [
+      "ecg"
+    ]
+  },
+  {
+    "id": 2,
+    "group": "base16",
+    "question": "Балалар дәрігеріне жазылғым келеді",
+    "relevant": [
+      "pediatrician"
+    ]
+  },
+  {
+    "id": 3,
+    "group": "base16",
+    "question": "Көру қабілетін тексеру",
+    "relevant": [
+      "ophthalmologist",
+      "vision"
+    ]
+  },
+  {
+    "id": 4,
+    "group": "base16",
+    "question": "Құлақ мұрын тамақ дәрігері",
+    "relevant": [
+      "ent"
+    ]
+  },
+  {
+    "id": 5,
+    "group": "base16",
+    "question": "Қалқанша бездің ультрадыбыстық зерттеуі",
+    "relevant": [
+      "ultrasound-thyroid"
+    ]
+  },
+  {
+    "id": 6,
+    "group": "base16",
+    "question": "Қандағы қант мөлшерін білу",
+    "relevant": [
+      "glucose"
+    ]
+  },
+  {
+    "id": 7,
+    "group": "base16",
+    "question": "Өкпенің суретін түсіру",
+    "relevant": [
+      "xray-chest"
+    ]
+  },
+  {
+    "id": 8,
+    "group": "base16",
+    "question": "Жүректің жұмысын тәулік бойы тіркеу",
+    "relevant": [
+      "holter"
+    ]
+  },
+  {
+    "id": 9,
+    "group": "base16",
+    "question": "Общий анализ крови",
+    "relevant": [
+      "blood-count"
+    ]
+  },
+  {
+    "id": 10,
+    "group": "base16",
+    "question": "УЗИ почек и мочевого пузыря",
+    "relevant": [
+      "ultrasound-kidneys"
+    ]
+  },
+  {
+    "id": 11,
+    "group": "base16",
+    "question": "Консультация кожного врача",
+    "relevant": [
+      "dermatologist"
+    ]
+  },
+  {
+    "id": 12,
+    "group": "base16",
+    "question": "Холестерин мен май алмасуын тексеру",
+    "relevant": [
+      "lipids"
+    ]
+  },
+  {
+    "id": 13,
+    "group": "base16",
+    "question": "D дәруменінің деңгейі",
+    "relevant": [
+      "vitamin-d"
+    ]
+  },
+  {
+    "id": 14,
+    "group": "base16",
+    "question": "Темір қорын анықтайтын талдау",
+    "relevant": [
+      "ferritin"
+    ]
+  },
+  {
+    "id": 15,
+    "group": "base16",
+    "question": "Есту қабілетін тексеру",
+    "relevant": [
+      "hearing"
+    ]
+  },
+  {
+    "id": 16,
+    "group": "base16",
+    "question": "Қан қысымын тәуліктік бақылау",
+    "relevant": [
+      "bp-monitor"
+    ]
+  },
+  {
+    "id": 17,
+    "group": "own5",
+    "question": "Жалпы денсаулықты жоспарлы тексеру пакеті",
+    "relevant": [
+      "checkup"
+    ]
+  },
+  {
+    "id": 18,
+    "group": "own5",
+    "question": "Жүйке жүйесі бойынша маман",
+    "relevant": [
+      "neurologist"
+    ]
+  },
+  {
+    "id": 19,
+    "group": "own5",
+    "question": "Тыныс алу қызметін өлшеу",
+    "relevant": [
+      "spirometry"
+    ]
+  },
+  {
+    "id": 20,
+    "group": "own5",
+    "question": "Жүректің УДЗ зерттеуі",
+    "relevant": [
+      "echo"
+    ]
+  },
+  {
+    "id": 21,
+    "group": "own5",
+    "question": "Қозғалысты қалпына келтіру дәрігері",
+    "relevant": [
+      "physio-consult"
+    ]
+  }
+]

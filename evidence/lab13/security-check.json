@@ -1,0 +1,15 @@
+{
+  "files_scanned": 205,
+  "actual_private_values_found": false,
+  "environment_ignored": true,
+  "model_weights_ignored": true,
+  "backups_ignored": true,
+  "environment_permissions": "0600",
+  "git_branch": "main",
+  "git_committed": false,
+  "git_pushed": false,
+  "unrelated_user_changes_preserved": [
+    "evidence/lab12/fixture-check.json",
+    "blog/Мұратов Нұрдәулет Лаб10.docx"
+  ]
+}

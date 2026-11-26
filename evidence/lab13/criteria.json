@@ -1,0 +1,66 @@
+{
+  "note": "Evidence mapping, not an awarded grade. Oral defense remains the student's work.",
+  "criteria": [
+    {
+      "criterion": "pgvector, models, migration, embed_all",
+      "points": 2,
+      "state": "implemented",
+      "evidence": [
+        "knowledge/models.py",
+        "knowledge/migrations/0001_initial.py",
+        "knowledge/management/commands/embed_all.py",
+        "evidence/lab13/indexes.json"
+      ]
+    },
+    {
+      "criterion": "Four search methods, time, cosine distance",
+      "points": 1.5,
+      "state": "implemented",
+      "evidence": [
+        "knowledge/search.py",
+        "knowledge/templates/knowledge/search.html",
+        "evidence/lab13/screenshots/search-desktop.png"
+      ]
+    },
+    {
+      "criterion": "Recall@5, MRR, 16+5 questions, conclusions",
+      "points": 2,
+      "state": "measured",
+      "evidence": [
+        "knowledge/data/eval.json",
+        "evidence/lab13/search-evaluation.json",
+        "LAB13.md"
+      ]
+    },
+    {
+      "criterion": "RAG cutoff, references, refusal, five-case analysis",
+      "points": 2,
+      "state": "measured_with_documented_false_refusal",
+      "evidence": [
+        "knowledge/rag.py",
+        "evidence/lab13/rag-calibration.json",
+        "evidence/lab13/rag-evaluation.json"
+      ]
+    },
+    {
+      "criterion": "REST API validation, codes and throttle",
+      "points": 0.5,
+      "state": "tested",
+      "evidence": [
+        "knowledge/views.py",
+        "knowledge/serializers.py",
+        "knowledge/service.py",
+        "knowledge/tests.py",
+        "evidence/lab13/api-checks.json"
+      ]
+    },
+    {
+      "criterion": "Oral defense and two questions",
+      "points": 2,
+      "state": "student_must_defend",
+      "evidence": [
+        "LAB13.md"
+      ]
+    }
+  ]
+}

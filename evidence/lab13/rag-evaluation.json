@@ -1,0 +1,237 @@
+{
+  "created_at": "2026-11-26T13:27:09.528615+05:00",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "dimensions": 384,
+  "chunker_version": "paragraph-sentence-v1",
+  "chunk_max_chars": 200,
+  "corpus_sha256": "4f3734fc21575aa28309e51b517e2dd073cc3b4a279880354497ad5914cc9157",
+  "threshold": 0.16361656307179961,
+  "llm_evaluated": true,
+  "complete": true,
+  "api_calls": 3,
+  "cases": [
+    {
+      "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+      "expected_article": "documents",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "documents",
+          "distance": 0.15623712539672852
+        },
+        {
+          "article": "children",
+          "distance": 0.15947967767715454
+        },
+        {
+          "article": "documents",
+          "distance": 0.16102555874066193
+        }
+      ],
+      "result": {
+        "answer": "Қабылдауға келгенде жеке куәлігіңізді немесе цифрлық құжатыңызды көрсетіңіз.[1] Бұрынғы зерттеу қорытындылары бар болса, дәрігерге көрсету үшін өзіңізбен бірге ала келуге болады.[3] Құжаттардың көшірмесін көмекші чатына жібермеңіз.[3]",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 2,
+            "title": "Қабылдауға қажетті құжаттар",
+            "text": "Қабылдауға келгенде жеке куәлігіңізді немесе цифрлық құжатыңызды көрсетіңіз. Тіркеуші жеке басыңызды тексереді.",
+            "url": "/help/documents/",
+            "distance": 0.156237,
+            "cited": true
+          },
+          {
+            "number": 2,
+            "article_id": 8,
+            "title": "Баламен қабылдауға келу",
+            "text": "Баланың туу туралы куәлігін және бірге келген заңды өкілдің жеке куәлігін ала келіңіз. Қосымша құжаттар қажет болса, тіркеуші алдын ала хабарлайды.",
+            "url": "/help/children/",
+            "distance": 0.15948,
+            "cited": false
+          },
+          {
+            "number": 3,
+            "article_id": 2,
+            "title": "Қабылдауға қажетті құжаттар",
+            "text": "Бұрынғы зерттеу қорытындылары бар болса, дәрігерге көрсету үшін өзіңізбен бірге ала келуге болады. Құжаттардың көшірмесін көмекші чатына жібермеңіз.",
+            "url": "/help/documents/",
+            "distance": 0.161026,
+            "cited": true
+          }
+        ],
+        "usage": {
+          "input_tokens": 443,
+          "output_tokens": 83
+        },
+        "llm_called": true,
+        "refused": false
+      },
+      "expected_source_found": true,
+      "refusal_matches": true,
+      "ms": 5169.353959000091
+    },
+    {
+      "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+      "expected_article": "cancellation",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "cancellation",
+          "distance": 0.1310452999730044
+        },
+        {
+          "article": "cancellation",
+          "distance": 0.1632443374554493
+        },
+        {
+          "article": "lateness",
+          "distance": 0.1641804976248089
+        }
+      ],
+      "result": {
+        "answer": "Қабылдаудан бас тарту үшін кемінде 2 сағат бұрын ескертуіңіз керек. [1] Тіркеуші жазбаның күйін жаңартады немесе басқа бос уақытты ұсынады, ал көмекші чат қабылдауды өзі өзгертпейді және жоймайды. [2]",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 3,
+            "title": "Қабылдаудан бас тарту",
+            "text": "Қабылдаудан бас тарту немесе уақытын ауыстыру үшін тіркеушіге хабарлаңыз. Кемінде 2 сағат бұрын ескертуіңізді сұраймыз.",
+            "url": "/help/cancellation/",
+            "distance": 0.131045,
+            "cited": true
+          },
+          {
+            "number": 2,
+            "article_id": 3,
+            "title": "Қабылдаудан бас тарту",
+            "text": "Тіркеуші жазбаның күйін жаңартады немесе басқа бос уақытты ұсынады. Көмекші чат қабылдауды өзі өзгертпейді және жоймайды.",
+            "url": "/help/cancellation/",
+            "distance": 0.163244,
+            "cited": true
+          }
+        ],
+        "usage": {
+          "input_tokens": 368,
+          "output_tokens": 73
+        },
+        "llm_called": true,
+        "refused": false
+      },
+      "expected_source_found": true,
+      "refusal_matches": true,
+      "ms": 1837.3049580000043
+    },
+    {
+      "question": "Емханада төлемді қандай тәсілмен жасаймын?",
+      "expected_article": "payment",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "payment",
+          "distance": 0.16397175681506826
+        },
+        {
+          "article": "payment",
+          "distance": 0.18259716033935547
+        },
+        {
+          "article": "children",
+          "distance": 0.19756615161895752
+        }
+      ],
+      "result": {
+        "answer": "Білмеймін: анықтамалықта бұл туралы ақпарат жоқ.",
+        "grounded": true,
+        "sources": [],
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        },
+        "llm_called": false,
+        "refused": true
+      },
+      "expected_source_found": false,
+      "refusal_matches": false,
+      "ms": 26.92379199993411
+    },
+    {
+      "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+      "expected_article": "hours",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "hours",
+          "distance": 0.15183842182159424
+        },
+        {
+          "article": "privacy",
+          "distance": 0.1910456418991089
+        },
+        {
+          "article": "payment",
+          "distance": 0.1926179883664243
+        }
+      ],
+      "result": {
+        "answer": "Емхана дүйсенбіден жұмаға дейін 08:00-де ашылып, 18:00-де жабылады. [1]",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 6,
+            "title": "Емхананың жұмыс уақыты",
+            "text": "Емхана дүйсенбіден жұмаға дейін 08:00-18:00 аралығында жұмыс істейді. Сенбі күні жұмыс уақыты 09:00-13:00. Жексенбі — демалыс күні. Мереке күндеріндегі жұмыс кестесін тіркеушіден алдын ала нақтылаңыз.",
+            "url": "/help/hours/",
+            "distance": 0.151838,
+            "cited": true
+          }
+        ],
+        "usage": {
+          "input_tokens": 339,
+          "output_tokens": 36
+        },
+        "llm_called": true,
+        "refused": false
+      },
+      "expected_source_found": true,
+      "refusal_matches": true,
+      "ms": 5144.325415999901
+    },
+    {
+      "question": "Емханада компьютерлік томографтың моделі қандай?",
+      "expected_article": null,
+      "must_refuse": true,
+      "nearest": [
+        {
+          "article": "privacy",
+          "distance": 0.17303443986382572
+        },
+        {
+          "article": "payment",
+          "distance": 0.17662672787547617
+        },
+        {
+          "article": "privacy",
+          "distance": 0.18695528429479957
+        }
+      ],
+      "result": {
+        "answer": "Білмеймін: анықтамалықта бұл туралы ақпарат жоқ.",
+        "grounded": true,
+        "sources": [],
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        },
+        "llm_called": false,
+        "refused": true
+      },
+      "expected_source_found": false,
+      "refusal_matches": true,
+      "ms": 25.60845900006825
+    }
+  ]
+}

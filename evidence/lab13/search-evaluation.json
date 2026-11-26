@@ -1,0 +1,2152 @@
+{
+  "created_at": "2026-11-26T13:28:55.540312+05:00",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "dimensions": 384,
+  "chunker_version": "paragraph-sentence-v1",
+  "chunk_max_chars": 200,
+  "corpus_sha256": "4f3734fc21575aa28309e51b517e2dd073cc3b4a279880354497ad5914cc9157",
+  "complete": true,
+  "questions": 21,
+  "repeats": 3,
+  "api_calls": 0,
+  "timing": "Median of warm runs; query embedding measured separately and shared by vector/hybrid. Includes ORM materialization.",
+  "dataset": "16 base questions adapted to clinic + 5 own. Original shop eval.json was not attached to lecture.",
+  "cases": [
+    {
+      "id": 1,
+      "group": "base16",
+      "question": "ЭКГ қызметін іздеп жүрмін",
+      "relevant": [
+        "ecg"
+      ],
+      "embedding_ms": 11.008500000116328,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "ecg",
+            "holter",
+            "tsh",
+            "spirometry",
+            "checkup"
+          ],
+          "ids": [
+            12,
+            14,
+            23,
+            27,
+            31
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.8948330000275746,
+          "runs_ms": [
+            3.012291000004552,
+            2.8948330000275746,
+            2.869124999961059
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "ecg",
+            "holter",
+            "spirometry",
+            "checkup"
+          ],
+          "ids": [
+            12,
+            14,
+            27,
+            31
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.7205410001442942,
+          "runs_ms": [
+            2.898291000065001,
+            2.7205410001442942,
+            2.6954169998134603
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "ecg",
+            "holter",
+            "checkup",
+            "ultrasound-thyroid",
+            "echo"
+          ],
+          "ids": [
+            12,
+            14,
+            31,
+            17,
+            13
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.8732500000405707,
+          "runs_ms": [
+            0.8732500000405707,
+            0.8745830000407295,
+            0.7560419999208534
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "ecg",
+            "holter",
+            "checkup",
+            "spirometry",
+            "ultrasound-thyroid"
+          ],
+          "ids": [
+            12,
+            14,
+            31,
+            27,
+            17
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.492709000056493,
+          "runs_ms": [
+            3.5614999999324937,
+            3.437625000060507,
+            3.492709000056493
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "group": "base16",
+      "question": "Балалар дәрігеріне жазылғым келеді",
+      "relevant": [
+        "pediatrician"
+      ],
+      "embedding_ms": 5.392875000097774,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "pediatrician"
+          ],
+          "ids": [
+            5
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.1745829999181296,
+          "runs_ms": [
+            3.217041999960202,
+            3.151207999962935,
+            3.1745829999181296
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "pediatrician"
+          ],
+          "ids": [
+            5
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.5827499998740677,
+          "runs_ms": [
+            2.5827499998740677,
+            2.643250000119224,
+            2.581541999916226
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "pediatrician",
+            "vaccination-consult",
+            "dermatologist",
+            "urologist",
+            "surgeon"
+          ],
+          "ids": [
+            5,
+            30,
+            8,
+            11,
+            4
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.7666250000966102,
+          "runs_ms": [
+            0.7666250000966102,
+            0.7682920002025639,
+            0.7394169999770384
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "pediatrician",
+            "vaccination-consult",
+            "dermatologist",
+            "urologist",
+            "surgeon"
+          ],
+          "ids": [
+            5,
+            30,
+            8,
+            11,
+            4
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.332167000053232,
+          "runs_ms": [
+            3.332167000053232,
+            3.290583000080005,
+            3.388500000028216
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "group": "base16",
+      "question": "Көру қабілетін тексеру",
+      "relevant": [
+        "ophthalmologist",
+        "vision"
+      ],
+      "embedding_ms": 6.060500000103275,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "therapist",
+            "ophthalmologist",
+            "ecg",
+            "holter",
+            "bp-monitor"
+          ],
+          "ids": [
+            1,
+            6,
+            12,
+            14,
+            15
+          ],
+          "recall_at_5": 0.5,
+          "rr": 0.5,
+          "ms": 2.436958000089362,
+          "runs_ms": [
+            2.436958000089362,
+            2.4561249999806023,
+            2.3984590000054595
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "ophthalmologist",
+            "vision",
+            "hearing",
+            "ecg",
+            "holter"
+          ],
+          "ids": [
+            6,
+            29,
+            28,
+            12,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.8272079998714617,
+          "runs_ms": [
+            2.8272079998714617,
+            2.8695420000985905,
+            2.817542000002504
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "vision",
+            "hearing",
+            "ophthalmologist",
+            "ultrasound-kidneys",
+            "ultrasound-thyroid"
+          ],
+          "ids": [
+            29,
+            28,
+            6,
+            18,
+            17
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.7780410001032578,
+          "runs_ms": [
+            0.6208749998677376,
+            0.8082080000804126,
+            0.7780410001032578
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "vision",
+            "ophthalmologist",
+            "hearing",
+            "ecg",
+            "holter"
+          ],
+          "ids": [
+            29,
+            6,
+            28,
+            12,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.9226670000971353,
+          "runs_ms": [
+            3.860166000094978,
+            4.188957999986087,
+            3.9226670000971353
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "group": "base16",
+      "question": "Құлақ мұрын тамақ дәрігері",
+      "relevant": [
+        "ent"
+      ],
+      "embedding_ms": 6.362374999980602,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "pediatrician",
+            "ophthalmologist",
+            "ent",
+            "dermatologist",
+            "physio-consult"
+          ],
+          "ids": [
+            5,
+            6,
+            7,
+            8,
+            32
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.3333333333333333,
+          "ms": 3.1296659999497933,
+          "runs_ms": [
+            3.1296659999497933,
+            2.6864999999816064,
+            3.1520419997832505
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "ent"
+          ],
+          "ids": [
+            7
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.623541000048135,
+          "runs_ms": [
+            2.623541000048135,
+            2.700790999824676,
+            2.5937919999705628
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "ent",
+            "endocrinologist",
+            "physio-consult",
+            "urologist",
+            "dermatologist"
+          ],
+          "ids": [
+            7,
+            9,
+            32,
+            11,
+            8
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.8440840001640026,
+          "runs_ms": [
+            0.8440840001640026,
+            0.8496250000007421,
+            0.8310420000725571
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "ent",
+            "endocrinologist",
+            "physio-consult",
+            "urologist",
+            "dermatologist"
+          ],
+          "ids": [
+            7,
+            9,
+            32,
+            11,
+            8
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.5873750000519067,
+          "runs_ms": [
+            3.603042000122514,
+            3.569917000049827,
+            3.5873750000519067
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "group": "base16",
+      "question": "Қалқанша бездің ультрадыбыстық зерттеуі",
+      "relevant": [
+        "ultrasound-thyroid"
+      ],
+      "embedding_ms": 7.154958000000988,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "endocrinologist",
+            "echo",
+            "ultrasound-abdomen",
+            "ultrasound-thyroid",
+            "ultrasound-kidneys"
+          ],
+          "ids": [
+            9,
+            13,
+            16,
+            17,
+            18
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.25,
+          "ms": 3.114332999984981,
+          "runs_ms": [
+            3.219499999886466,
+            3.114332999984981,
+            3.0578329999570997
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "ultrasound-thyroid",
+            "echo",
+            "ultrasound-abdomen",
+            "endocrinologist",
+            "ultrasound-kidneys"
+          ],
+          "ids": [
+            17,
+            13,
+            16,
+            9,
+            18
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.9351670000323793,
+          "runs_ms": [
+            2.972333999878174,
+            2.9351670000323793,
+            2.9214580001735158
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "ultrasound-thyroid",
+            "ultrasound-abdomen",
+            "ultrasound-kidneys",
+            "echo",
+            "holter"
+          ],
+          "ids": [
+            17,
+            16,
+            18,
+            13,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.7729170001766761,
+          "runs_ms": [
+            0.8838749999995343,
+            0.7729170001766761,
+            0.7063330001528811
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "ultrasound-thyroid",
+            "ultrasound-abdomen",
+            "echo",
+            "ultrasound-kidneys",
+            "endocrinologist"
+          ],
+          "ids": [
+            17,
+            16,
+            13,
+            18,
+            9
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.0854169999420265,
+          "runs_ms": [
+            4.057667000097354,
+            4.189708000012615,
+            4.0854169999420265
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "group": "base16",
+      "question": "Қандағы қант мөлшерін білу",
+      "relevant": [
+        "glucose"
+      ],
+      "embedding_ms": 7.335499999953754,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "glucose",
+            "lipids",
+            "vitamin-d",
+            "ferritin"
+          ],
+          "ids": [
+            21,
+            22,
+            24,
+            25
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.9731250001532317,
+          "runs_ms": [
+            2.98625000004904,
+            2.7564170000005106,
+            2.9731250001532317
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "glucose",
+            "vitamin-d",
+            "lipids",
+            "ferritin"
+          ],
+          "ids": [
+            21,
+            24,
+            22,
+            25
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.8999580001709546,
+          "runs_ms": [
+            2.8525420000278245,
+            3.011834000062663,
+            2.8999580001709546
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "glucose",
+            "ferritin",
+            "ultrasound-thyroid",
+            "vitamin-d",
+            "blood-count"
+          ],
+          "ids": [
+            21,
+            25,
+            17,
+            24,
+            19
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.9983750001083536,
+          "runs_ms": [
+            1.0490000001937005,
+            0.9983750001083536,
+            0.9565420000399172
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "glucose",
+            "vitamin-d",
+            "ferritin",
+            "lipids",
+            "ultrasound-thyroid"
+          ],
+          "ids": [
+            21,
+            24,
+            25,
+            22,
+            17
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.964750000022832,
+          "runs_ms": [
+            3.9713339999707387,
+            3.964750000022832,
+            3.7059169999338337
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "group": "base16",
+      "question": "Өкпенің суретін түсіру",
+      "relevant": [
+        "xray-chest"
+      ],
+      "embedding_ms": 8.418791999929454,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "xray-chest",
+            "spirometry"
+          ],
+          "ids": [
+            26,
+            27
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.5761670001429593,
+          "runs_ms": [
+            2.5761670001429593,
+            2.680750000081389,
+            2.5685420000627346
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "xray-chest",
+            "spirometry"
+          ],
+          "ids": [
+            26,
+            27
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.6990409999143594,
+          "runs_ms": [
+            2.736375000040425,
+            2.6990409999143594,
+            2.6887080000506103
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "xray-chest",
+            "vision",
+            "vaccination-consult",
+            "ultrasound-thyroid",
+            "physio-consult"
+          ],
+          "ids": [
+            26,
+            29,
+            30,
+            17,
+            32
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.9421659999588883,
+          "runs_ms": [
+            0.7761249999020947,
+            0.9421659999588883,
+            0.9459999998853164
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "xray-chest",
+            "spirometry",
+            "vision",
+            "vaccination-consult",
+            "ultrasound-thyroid"
+          ],
+          "ids": [
+            26,
+            27,
+            29,
+            30,
+            17
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.9863749998403364,
+          "runs_ms": [
+            3.9863749998403364,
+            4.247792000114714,
+            3.910833999952956
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "group": "base16",
+      "question": "Жүректің жұмысын тәулік бойы тіркеу",
+      "relevant": [
+        "holter"
+      ],
+      "embedding_ms": 8.987583000134691,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "cardiologist",
+            "neurologist",
+            "ent",
+            "endocrinologist",
+            "gynecologist"
+          ],
+          "ids": [
+            2,
+            3,
+            7,
+            9,
+            10
+          ],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 3.674292000141577,
+          "runs_ms": [
+            2.841375000116386,
+            3.6874160000479606,
+            3.674292000141577
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "ecg",
+            "holter",
+            "echo",
+            "bp-monitor"
+          ],
+          "ids": [
+            12,
+            14,
+            13,
+            15
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "ms": 2.931624999973792,
+          "runs_ms": [
+            3.0258340000273165,
+            2.901417000202855,
+            2.931624999973792
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "bp-monitor",
+            "ecg",
+            "holter",
+            "ultrasound-thyroid",
+            "cardiologist"
+          ],
+          "ids": [
+            15,
+            12,
+            14,
+            17,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.3333333333333333,
+          "ms": 1.0447909999129479,
+          "runs_ms": [
+            1.079290999996374,
+            1.0447909999129479,
+            1.024749999942287
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "ecg",
+            "bp-monitor",
+            "holter",
+            "echo",
+            "ultrasound-thyroid"
+          ],
+          "ids": [
+            12,
+            15,
+            14,
+            13,
+            17
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.3333333333333333,
+          "ms": 4.154875000040192,
+          "runs_ms": [
+            4.154875000040192,
+            3.572916000166515,
+            4.178583000111757
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "group": "base16",
+      "question": "Общий анализ крови",
+      "relevant": [
+        "blood-count"
+      ],
+      "embedding_ms": 9.363749999920401,
+      "methods": {
+        "icontains": {
+          "slugs": [],
+          "ids": [],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 2.682000000049811,
+          "runs_ms": [
+            2.742167000178597,
+            2.680915999917488,
+            2.682000000049811
+          ]
+        },
+        "fulltext": {
+          "slugs": [],
+          "ids": [],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 2.638334000039322,
+          "runs_ms": [
+            2.4916250001751905,
+            2.723500000001877,
+            2.638334000039322
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "blood-count",
+            "checkup",
+            "glucose",
+            "bp-monitor",
+            "lipids"
+          ],
+          "ids": [
+            19,
+            31,
+            21,
+            15,
+            22
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.0562920001575549,
+          "runs_ms": [
+            1.0562920001575549,
+            1.0545000000092841,
+            1.110041999936584
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "blood-count",
+            "checkup",
+            "glucose",
+            "bp-monitor",
+            "lipids"
+          ],
+          "ids": [
+            19,
+            31,
+            21,
+            15,
+            22
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.8579160000153934,
+          "runs_ms": [
+            3.8579160000153934,
+            3.7875000000440195,
+            3.9024579998567788
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "group": "base16",
+      "question": "УЗИ почек и мочевого пузыря",
+      "relevant": [
+        "ultrasound-kidneys"
+      ],
+      "embedding_ms": 9.424833000139188,
+      "methods": {
+        "icontains": {
+          "slugs": [],
+          "ids": [],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 3.4317919999011792,
+          "runs_ms": [
+            3.389666999964902,
+            3.5080000000107248,
+            3.4317919999011792
+          ]
+        },
+        "fulltext": {
+          "slugs": [],
+          "ids": [],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 2.7199999999538704,
+          "runs_ms": [
+            2.7199999999538704,
+            2.4410410001109994,
+            2.9610829999455746
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "ultrasound-kidneys",
+            "xray-chest",
+            "ultrasound-thyroid",
+            "checkup",
+            "echo"
+          ],
+          "ids": [
+            18,
+            26,
+            17,
+            31,
+            13
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.0407500001292647,
+          "runs_ms": [
+            1.05762499993034,
+            1.0407500001292647,
+            1.0147919999781152
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "ultrasound-kidneys",
+            "xray-chest",
+            "ultrasound-thyroid",
+            "checkup",
+            "echo"
+          ],
+          "ids": [
+            18,
+            26,
+            17,
+            31,
+            13
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.127749999952357,
+          "runs_ms": [
+            4.091166000080193,
+            4.127749999952357,
+            4.3012090000047465
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "group": "base16",
+      "question": "Консультация кожного врача",
+      "relevant": [
+        "dermatologist"
+      ],
+      "embedding_ms": 9.275541000079102,
+      "methods": {
+        "icontains": {
+          "slugs": [],
+          "ids": [],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 2.6324590000967873,
+          "runs_ms": [
+            2.6693330000853166,
+            2.6324590000967873,
+            2.1882920000280137
+          ]
+        },
+        "fulltext": {
+          "slugs": [],
+          "ids": [],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 2.69741600004636,
+          "runs_ms": [
+            2.682000000049811,
+            2.69741600004636,
+            2.866457999971317
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "dermatologist",
+            "vaccination-consult",
+            "cardiologist",
+            "endocrinologist",
+            "urologist"
+          ],
+          "ids": [
+            8,
+            30,
+            2,
+            9,
+            11
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.0308750001968292,
+          "runs_ms": [
+            1.0728750000907894,
+            1.0308750001968292,
+            1.020124999968175
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "dermatologist",
+            "vaccination-consult",
+            "cardiologist",
+            "endocrinologist",
+            "urologist"
+          ],
+          "ids": [
+            8,
+            30,
+            2,
+            9,
+            11
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.906375000042317,
+          "runs_ms": [
+            3.8796669998646394,
+            3.906375000042317,
+            4.02354099992408
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "group": "base16",
+      "question": "Холестерин мен май алмасуын тексеру",
+      "relevant": [
+        "lipids"
+      ],
+      "embedding_ms": 10.47579200007931,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "therapist",
+            "neurologist",
+            "pediatrician",
+            "ophthalmologist",
+            "dermatologist"
+          ],
+          "ids": [
+            1,
+            3,
+            5,
+            6,
+            8
+          ],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 3.4737500000119326,
+          "runs_ms": [
+            3.591333000031227,
+            3.4251250001489097,
+            3.4737500000119326
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "lipids",
+            "checkup",
+            "vision",
+            "ophthalmologist",
+            "ecg"
+          ],
+          "ids": [
+            22,
+            31,
+            29,
+            6,
+            12
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.338500000154454,
+          "runs_ms": [
+            3.3731669998360303,
+            3.0178750000686705,
+            3.338500000154454
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "ultrasound-kidneys",
+            "lipids",
+            "vision",
+            "holter",
+            "ferritin"
+          ],
+          "ids": [
+            18,
+            22,
+            29,
+            14,
+            25
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "ms": 1.0223750000477594,
+          "runs_ms": [
+            1.0223750000477594,
+            1.0210409998308023,
+            1.0310840000329335
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "lipids",
+            "vision",
+            "holter",
+            "ecg",
+            "xray-chest"
+          ],
+          "ids": [
+            22,
+            29,
+            14,
+            12,
+            26
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.826374999993277,
+          "runs_ms": [
+            4.826374999993277,
+            4.792167000005065,
+            4.874041999983092
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "group": "base16",
+      "question": "D дәруменінің деңгейі",
+      "relevant": [
+        "vitamin-d"
+      ],
+      "embedding_ms": 9.553833000154555,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "glucose",
+            "vitamin-d"
+          ],
+          "ids": [
+            21,
+            24
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "ms": 2.030583000077968,
+          "runs_ms": [
+            2.030583000077968,
+            2.0105410001178825,
+            2.0719999999982974
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "vitamin-d"
+          ],
+          "ids": [
+            24
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.845375000106287,
+          "runs_ms": [
+            2.96537500003069,
+            2.7755000000979635,
+            2.845375000106287
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "vitamin-d",
+            "glucose",
+            "ultrasound-thyroid",
+            "dermatologist",
+            "ferritin"
+          ],
+          "ids": [
+            24,
+            21,
+            17,
+            8,
+            25
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.0736659999110998,
+          "runs_ms": [
+            1.0924999999133433,
+            1.0736659999110998,
+            1.0522079999191192
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "vitamin-d",
+            "glucose",
+            "ultrasound-thyroid",
+            "dermatologist",
+            "ferritin"
+          ],
+          "ids": [
+            24,
+            21,
+            17,
+            8,
+            25
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.164708000189421,
+          "runs_ms": [
+            3.348208000033992,
+            4.164708000189421,
+            4.266541000106372
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "group": "base16",
+      "question": "Темір қорын анықтайтын талдау",
+      "relevant": [
+        "ferritin"
+      ],
+      "embedding_ms": 9.508417000006375,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "blood-count",
+            "urinalysis",
+            "glucose",
+            "lipids",
+            "tsh"
+          ],
+          "ids": [
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 3.364333000035913,
+          "runs_ms": [
+            3.425084000127754,
+            3.364333000035913,
+            2.608874999850741
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "ferritin",
+            "blood-count",
+            "urinalysis",
+            "glucose",
+            "lipids"
+          ],
+          "ids": [
+            25,
+            19,
+            20,
+            21,
+            22
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.1700419999651785,
+          "runs_ms": [
+            3.1700419999651785,
+            3.110542000058558,
+            3.2181659998968826
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "ferritin",
+            "glucose",
+            "ultrasound-thyroid",
+            "tsh",
+            "urinalysis"
+          ],
+          "ids": [
+            25,
+            21,
+            17,
+            23,
+            20
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.1603749999267166,
+          "runs_ms": [
+            1.1603749999267166,
+            1.139457999897786,
+            1.1797499998920102
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "ferritin",
+            "glucose",
+            "urinalysis",
+            "tsh",
+            "lipids"
+          ],
+          "ids": [
+            25,
+            21,
+            20,
+            23,
+            22
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.483040999957666,
+          "runs_ms": [
+            4.5521249999183055,
+            4.483000000163884,
+            4.483040999957666
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "group": "base16",
+      "question": "Есту қабілетін тексеру",
+      "relevant": [
+        "hearing"
+      ],
+      "embedding_ms": 9.77975000000697,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "therapist",
+            "ophthalmologist",
+            "ecg",
+            "holter",
+            "bp-monitor"
+          ],
+          "ids": [
+            1,
+            6,
+            12,
+            14,
+            15
+          ],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 2.6466250001249136,
+          "runs_ms": [
+            2.725333999933355,
+            2.6466250001249136,
+            2.635499999996682
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "hearing",
+            "ophthalmologist",
+            "vision",
+            "ecg",
+            "holter"
+          ],
+          "ids": [
+            28,
+            6,
+            29,
+            12,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.0974159999459516,
+          "runs_ms": [
+            3.163458000017272,
+            3.0974159999459516,
+            2.033625000194661
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "vision",
+            "hearing",
+            "ultrasound-kidneys",
+            "bp-monitor",
+            "holter"
+          ],
+          "ids": [
+            29,
+            28,
+            18,
+            15,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "ms": 1.039582999965205,
+          "runs_ms": [
+            1.0556250001627632,
+            1.039582999965205,
+            1.014166999993904
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "hearing",
+            "vision",
+            "ophthalmologist",
+            "bp-monitor",
+            "holter"
+          ],
+          "ids": [
+            28,
+            29,
+            6,
+            15,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.618957999809936,
+          "runs_ms": [
+            4.869166999924346,
+            4.618957999809936,
+            4.599124999913329
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "group": "base16",
+      "question": "Қан қысымын тәуліктік бақылау",
+      "relevant": [
+        "bp-monitor"
+      ],
+      "embedding_ms": 11.001875000147265,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "cardiologist",
+            "endocrinologist",
+            "holter",
+            "bp-monitor",
+            "ultrasound-thyroid"
+          ],
+          "ids": [
+            2,
+            9,
+            14,
+            15,
+            17
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.25,
+          "ms": 2.649833000077706,
+          "runs_ms": [
+            2.649833000077706,
+            2.604708000035316,
+            2.911374999939653
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "bp-monitor",
+            "cardiologist",
+            "holter",
+            "blood-count",
+            "checkup"
+          ],
+          "ids": [
+            15,
+            2,
+            14,
+            19,
+            31
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.0535829998825648,
+          "runs_ms": [
+            3.163000000085958,
+            3.0535829998825648,
+            3.043624999918393
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "bp-monitor",
+            "glucose",
+            "ultrasound-thyroid",
+            "vision",
+            "holter"
+          ],
+          "ids": [
+            15,
+            21,
+            17,
+            29,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.0431669998069992,
+          "runs_ms": [
+            1.0696669999106234,
+            1.0431669998069992,
+            1.0425420000501617
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "bp-monitor",
+            "holter",
+            "blood-count",
+            "checkup",
+            "cardiologist"
+          ],
+          "ids": [
+            15,
+            14,
+            19,
+            31,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.274458000054437,
+          "runs_ms": [
+            4.259082999851671,
+            4.274458000054437,
+            4.677207999975508
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "group": "own5",
+      "question": "Жалпы денсаулықты жоспарлы тексеру пакеті",
+      "relevant": [
+        "checkup"
+      ],
+      "embedding_ms": 9.530792000077781,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "therapist",
+            "surgeon",
+            "ophthalmologist",
+            "gynecologist",
+            "urologist"
+          ],
+          "ids": [
+            1,
+            4,
+            6,
+            10,
+            11
+          ],
+          "recall_at_5": 0.0,
+          "rr": 0.0,
+          "ms": 3.5406249999141437,
+          "runs_ms": [
+            3.638500000079148,
+            3.1575420000535814,
+            3.5406249999141437
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "checkup",
+            "urinalysis",
+            "vision",
+            "therapist",
+            "surgeon"
+          ],
+          "ids": [
+            31,
+            20,
+            29,
+            1,
+            4
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.5807920000934246,
+          "runs_ms": [
+            3.5807920000934246,
+            3.751290999844059,
+            3.4951669999827573
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "checkup",
+            "therapist",
+            "bp-monitor",
+            "holter",
+            "blood-count"
+          ],
+          "ids": [
+            31,
+            1,
+            15,
+            14,
+            19
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.1311250000289874,
+          "runs_ms": [
+            1.1729170000762679,
+            1.1311250000289874,
+            1.1301249999178253
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "checkup",
+            "therapist",
+            "vision",
+            "bp-monitor",
+            "holter"
+          ],
+          "ids": [
+            31,
+            1,
+            29,
+            15,
+            14
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.94837499991263,
+          "runs_ms": [
+            4.94837499991263,
+            4.051374999789914,
+            4.969333999952141
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "group": "own5",
+      "question": "Жүйке жүйесі бойынша маман",
+      "relevant": [
+        "neurologist"
+      ],
+      "embedding_ms": 12.530833000027997,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "cardiologist",
+            "neurologist",
+            "ent",
+            "dermatologist",
+            "endocrinologist"
+          ],
+          "ids": [
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "ms": 3.1898750000891596,
+          "runs_ms": [
+            3.2466659999954572,
+            3.1898750000891596,
+            2.7403340000091703
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "neurologist",
+            "urologist",
+            "cardiologist",
+            "ent",
+            "endocrinologist"
+          ],
+          "ids": [
+            3,
+            11,
+            2,
+            7,
+            9
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.2772499998827698,
+          "runs_ms": [
+            3.0845000001136214,
+            3.2910830000218994,
+            3.2772499998827698
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "neurologist",
+            "ultrasound-thyroid",
+            "cardiologist",
+            "physio-consult",
+            "dermatologist"
+          ],
+          "ids": [
+            3,
+            17,
+            2,
+            32,
+            8
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 1.0315000001810404,
+          "runs_ms": [
+            1.0315000001810404,
+            1.041916000076526,
+            1.0137499998563726
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "neurologist",
+            "cardiologist",
+            "urologist",
+            "physio-consult",
+            "endocrinologist"
+          ],
+          "ids": [
+            3,
+            2,
+            11,
+            32,
+            9
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.358165999974517,
+          "runs_ms": [
+            4.358165999974517,
+            4.359917000101632,
+            3.985333999935392
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "group": "own5",
+      "question": "Тыныс алу қызметін өлшеу",
+      "relevant": [
+        "spirometry"
+      ],
+      "embedding_ms": 9.874791999891386,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "bp-monitor",
+            "glucose",
+            "tsh",
+            "spirometry",
+            "vision"
+          ],
+          "ids": [
+            15,
+            21,
+            23,
+            27,
+            29
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.25,
+          "ms": 3.1602500000644795,
+          "runs_ms": [
+            3.100417000041489,
+            3.3550420000665326,
+            3.1602500000644795
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "spirometry",
+            "bp-monitor",
+            "glucose",
+            "vision",
+            "vaccination-consult"
+          ],
+          "ids": [
+            27,
+            15,
+            21,
+            29,
+            30
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.8179579999232374,
+          "runs_ms": [
+            2.9334580001432187,
+            2.8179579999232374,
+            1.8767080000543501
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "spirometry",
+            "bp-monitor",
+            "vision",
+            "glucose",
+            "physio-consult"
+          ],
+          "ids": [
+            27,
+            15,
+            29,
+            21,
+            32
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.8483750000323198,
+          "runs_ms": [
+            0.9059169999545702,
+            0.8483750000323198,
+            0.8315410000250267
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "spirometry",
+            "bp-monitor",
+            "glucose",
+            "vision",
+            "vaccination-consult"
+          ],
+          "ids": [
+            27,
+            15,
+            21,
+            29,
+            30
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 4.064415999891935,
+          "runs_ms": [
+            4.064415999891935,
+            4.029332999834878,
+            4.174292000016067
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "group": "own5",
+      "question": "Жүректің УДЗ зерттеуі",
+      "relevant": [
+        "echo"
+      ],
+      "embedding_ms": 7.1947499998259445,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "ecg",
+            "echo",
+            "ultrasound-abdomen",
+            "ultrasound-thyroid",
+            "ultrasound-kidneys"
+          ],
+          "ids": [
+            12,
+            13,
+            16,
+            17,
+            18
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "ms": 2.4552089998906013,
+          "runs_ms": [
+            1.948249999941254,
+            2.5876659999539697,
+            2.4552089998906013
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "echo",
+            "ultrasound-abdomen",
+            "ecg",
+            "ultrasound-thyroid",
+            "ultrasound-kidneys"
+          ],
+          "ids": [
+            13,
+            16,
+            12,
+            17,
+            18
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.989208000144572,
+          "runs_ms": [
+            2.989208000144572,
+            3.037040999970486,
+            2.1950830000605492
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "ultrasound-thyroid",
+            "ultrasound-kidneys",
+            "ecg",
+            "ultrasound-abdomen",
+            "echo"
+          ],
+          "ids": [
+            17,
+            18,
+            12,
+            16,
+            13
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.2,
+          "ms": 0.9017910001603013,
+          "runs_ms": [
+            0.9299170001213497,
+            0.9017910001603013,
+            0.8847500000683794
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "ultrasound-thyroid",
+            "echo",
+            "ultrasound-abdomen",
+            "ecg",
+            "ultrasound-kidneys"
+          ],
+          "ids": [
+            17,
+            13,
+            16,
+            12,
+            18
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "ms": 4.002249999984997,
+          "runs_ms": [
+            4.127500000095097,
+            4.002249999984997,
+            3.6211250001088047
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "group": "own5",
+      "question": "Қозғалысты қалпына келтіру дәрігері",
+      "relevant": [
+        "physio-consult"
+      ],
+      "embedding_ms": 7.8163329999370035,
+      "methods": {
+        "icontains": {
+          "slugs": [
+            "pediatrician",
+            "ophthalmologist",
+            "ent",
+            "dermatologist",
+            "physio-consult"
+          ],
+          "ids": [
+            5,
+            6,
+            7,
+            8,
+            32
+          ],
+          "recall_at_5": 1.0,
+          "rr": 0.2,
+          "ms": 3.1808749999981956,
+          "runs_ms": [
+            2.5432079999063717,
+            3.195249999862426,
+            3.1808749999981956
+          ]
+        },
+        "fulltext": {
+          "slugs": [
+            "physio-consult",
+            "ent"
+          ],
+          "ids": [
+            32,
+            7
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 2.7201249999961874,
+          "runs_ms": [
+            3.0228750001697335,
+            2.7201249999961874,
+            1.789540999880046
+          ]
+        },
+        "vector": {
+          "slugs": [
+            "physio-consult",
+            "urologist",
+            "dermatologist",
+            "cardiologist",
+            "xray-chest"
+          ],
+          "ids": [
+            32,
+            11,
+            8,
+            2,
+            26
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 0.8897499999420688,
+          "runs_ms": [
+            0.9850829999322741,
+            0.8897499999420688,
+            0.8820840000680619
+          ]
+        },
+        "hybrid": {
+          "slugs": [
+            "physio-consult",
+            "ent",
+            "urologist",
+            "dermatologist",
+            "cardiologist"
+          ],
+          "ids": [
+            32,
+            7,
+            11,
+            8,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "ms": 3.7076669998441503,
+          "runs_ms": [
+            3.912707999916165,
+            3.7076669998441503,
+            3.2352499999888096
+          ]
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "icontains": {
+      "recall_at_5": 0.5952380952380952,
+      "mrr": 0.3468253968253968,
+      "ms": 2.9720079047971617
+    },
+    "fulltext": {
+      "recall_at_5": 0.8571428571428571,
+      "mrr": 0.8333333333333334,
+      "ms": 2.912658571436363
+    },
+    "vector": {
+      "recall_at_5": 1.0,
+      "mrr": 0.8825396825396825,
+      "ms": 0.9661844286213073
+    },
+    "hybrid": {
+      "recall_at_5": 1.0,
+      "mrr": 0.9444444444444444,
+      "ms": 4.088894761891771
+    }
+  },
+  "embedding_mean_ms": 8.859636857171912
+}

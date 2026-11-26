@@ -1,0 +1,299 @@
+{
+  "created_at": "2026-11-26T13:25:19.210803+05:00",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "dimensions": 384,
+  "chunk_max_chars": 200,
+  "corpus_sha256": "4f3734fc21575aa28309e51b517e2dd073cc3b4a279880354497ad5914cc9157",
+  "api_calls": 0,
+  "rule": "Minimize 3*false_positive + false_negative; ties choose fewer false positives, then smaller threshold.",
+  "note": "Tiny development calibration, not a guarantee of answerability. Five RAG evaluation questions are separate.",
+  "selected": {
+    "threshold": 0.16361656307179961,
+    "false_positive": 0,
+    "false_negative": 3,
+    "loss": 3
+  },
+  "cases": [
+    {
+      "question": "Дәрігер қабылдауына қалай жазыламын?",
+      "relevant_article": "booking",
+      "known": true,
+      "nearest_distance": 0.13279085559899317,
+      "nearest_articles": [
+        "booking",
+        "privacy",
+        "referrals"
+      ]
+    },
+    {
+      "question": "Келгенде жеке басымды растайтын не әкелемін?",
+      "relevant_article": "documents",
+      "known": true,
+      "nearest_distance": 0.17934553746309512,
+      "nearest_articles": [
+        "documents",
+        "account",
+        "children"
+      ]
+    },
+    {
+      "question": "Қабылдауды болдырмау үшін қанша уақыт бұрын ескерту керек?",
+      "relevant_article": "cancellation",
+      "known": true,
+      "nearest_distance": 0.13792989069014427,
+      "nearest_articles": [
+        "cancellation",
+        "lateness",
+        "lateness"
+      ]
+    },
+    {
+      "question": "Банк картасымен төлем жасауға бола ма?",
+      "relevant_article": "payment",
+      "known": true,
+      "nearest_distance": 0.16025229810916153,
+      "nearest_articles": [
+        "payment",
+        "payment",
+        "accessibility"
+      ]
+    },
+    {
+      "question": "Сенбі күні сағат нешеге дейін ашықсыздар?",
+      "relevant_article": "hours",
+      "known": true,
+      "nearest_distance": 0.17545561936762066,
+      "nearest_articles": [
+        "hours",
+        "cancellation",
+        "lateness"
+      ]
+    },
+    {
+      "question": "Балаға қандай құжаттар алып келеміз?",
+      "relevant_article": "children",
+      "known": true,
+      "nearest_distance": 0.15145121199473588,
+      "nearest_articles": [
+        "children",
+        "children",
+        "documents"
+      ]
+    },
+    {
+      "question": "Мүгедектер арбасымен келуге мүмкіндік бар ма?",
+      "relevant_article": "accessibility",
+      "known": true,
+      "nearest_distance": 0.16033356426158019,
+      "nearest_articles": [
+        "children",
+        "accessibility",
+        "children"
+      ]
+    },
+    {
+      "question": "Кешігетін болсам кімге хабарлаймын?",
+      "relevant_article": "lateness",
+      "known": true,
+      "nearest_distance": 0.1730953947844851,
+      "nearest_articles": [
+        "lateness",
+        "cancellation",
+        "cancellation"
+      ]
+    },
+    {
+      "question": "Емхана директорының жеке телефон нөмірі қандай?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.16689956188201904,
+      "nearest_articles": [
+        "privacy",
+        "payment",
+        "hours"
+      ]
+    },
+    {
+      "question": "МРТ аппаратының өндірушісі кім?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.19376075267791748,
+      "nearest_articles": [
+        "privacy",
+        "payment",
+        "cancellation"
+      ]
+    },
+    {
+      "question": "Қай дәрігердің жалақысы ең жоғары?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.181485284478348,
+      "nearest_articles": [
+        "privacy",
+        "privacy",
+        "booking"
+      ]
+    },
+    {
+      "question": "Алматыдан Астанаға ұшақ билеті қанша тұрады?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.20185921197710033,
+      "nearest_articles": [
+        "payment",
+        "payment",
+        "accessibility"
+      ]
+    },
+    {
+      "question": "Ғарыш кемесінің отын құрамы қандай?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.2090193504679576,
+      "nearest_articles": [
+        "account",
+        "accessibility",
+        "booking"
+      ]
+    },
+    {
+      "question": "Абайдың туған жылы қашан?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.25589632987976074,
+      "nearest_articles": [
+        "children",
+        "account",
+        "payment"
+      ]
+    },
+    {
+      "question": "Жердің Күнді айналу жылдамдығы қанша?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.23084876629259454,
+      "nearest_articles": [
+        "cancellation",
+        "hours",
+        "account"
+      ]
+    },
+    {
+      "question": "Ноутбуктың жедел жадын қалай ауыстырамын?",
+      "relevant_article": null,
+      "known": false,
+      "nearest_distance": 0.1855844038028236,
+      "nearest_articles": [
+        "cancellation",
+        "account",
+        "booking"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "threshold": 0.0,
+      "false_positive": 0,
+      "false_negative": 8,
+      "loss": 8
+    },
+    {
+      "threshold": 0.13536037314456872,
+      "false_positive": 0,
+      "false_negative": 7,
+      "loss": 7
+    },
+    {
+      "threshold": 0.14469055134244008,
+      "false_positive": 0,
+      "false_negative": 6,
+      "loss": 6
+    },
+    {
+      "threshold": 0.1558517550519487,
+      "false_positive": 0,
+      "false_negative": 5,
+      "loss": 5
+    },
+    {
+      "threshold": 0.16029293118537086,
+      "false_positive": 0,
+      "false_negative": 4,
+      "loss": 4
+    },
+    {
+      "threshold": 0.16361656307179961,
+      "false_positive": 0,
+      "false_negative": 3,
+      "loss": 3
+    },
+    {
+      "threshold": 0.16999747833325207,
+      "false_positive": 1,
+      "false_negative": 3,
+      "loss": 6
+    },
+    {
+      "threshold": 0.17427550707605288,
+      "false_positive": 1,
+      "false_negative": 2,
+      "loss": 5
+    },
+    {
+      "threshold": 0.1774005784153579,
+      "false_positive": 1,
+      "false_negative": 1,
+      "loss": 4
+    },
+    {
+      "threshold": 0.18041541097072156,
+      "false_positive": 1,
+      "false_negative": 0,
+      "loss": 3
+    },
+    {
+      "threshold": 0.1835348441405858,
+      "false_positive": 2,
+      "false_negative": 0,
+      "loss": 6
+    },
+    {
+      "threshold": 0.18967257824037054,
+      "false_positive": 3,
+      "false_negative": 0,
+      "loss": 9
+    },
+    {
+      "threshold": 0.1978099823275089,
+      "false_positive": 4,
+      "false_negative": 0,
+      "loss": 12
+    },
+    {
+      "threshold": 0.20543928122252897,
+      "false_positive": 5,
+      "false_negative": 0,
+      "loss": 15
+    },
+    {
+      "threshold": 0.21993405838027608,
+      "false_positive": 6,
+      "false_negative": 0,
+      "loss": 18
+    },
+    {
+      "threshold": 0.24337254808617764,
+      "false_positive": 7,
+      "false_negative": 0,
+      "loss": 21
+    },
+    {
+      "threshold": 0.2558973298797607,
+      "false_positive": 8,
+      "false_negative": 0,
+      "loss": 24
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "created_at": "2026-11-26T13:23:25.241056+05:00",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "dimensions": 384,
+  "chunk_max_chars": 200,
+  "corpus_sha256": "4f3734fc21575aa28309e51b517e2dd073cc3b4a279880354497ad5914cc9157",
+  "threshold": 0.2,
+  "llm_evaluated": false,
+  "complete": true,
+  "api_calls": 0,
+  "cases": [
+    {
+      "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+      "expected_article": "documents",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "documents",
+          "distance": 0.1460633786878941
+        },
+        {
+          "article": "account",
+          "distance": 0.15582221746444702
+        },
+        {
+          "article": "children",
+          "distance": 0.16368899778258228
+        }
+      ],
+      "ms": 2400.235667000061
+    },
+    {
+      "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+      "expected_article": "cancellation",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "cancellation",
+          "distance": 0.12947045213335706
+        },
+        {
+          "article": "lateness",
+          "distance": 0.14313478978262284
+        },
+        {
+          "article": "booking",
+          "distance": 0.18481145086151363
+        }
+      ],
+      "ms": 7.478791000039564
+    },
+    {
+      "question": "Емханада төлемді қандай тәсілмен жасаймын?",
+      "expected_article": "payment",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "payment",
+          "distance": 0.17076349258422852
+        },
+        {
+          "article": "account",
+          "distance": 0.18546855449676514
+        },
+        {
+          "article": "cancellation",
+          "distance": 0.19751322269439697
+        }
+      ],
+      "ms": 7.894374999978027
+    },
+    {
+      "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+      "expected_article": "hours",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "hours",
+          "distance": 0.15183842182159424
+        },
+        {
+          "article": "cancellation",
+          "distance": 0.19778966903686523
+        },
+        {
+          "article": "privacy",
+          "distance": 0.19854700565338135
+        }
+      ],
+      "ms": 7.734000000027663
+    },
+    {
+      "question": "Емханада компьютерлік томографтың моделі қандай?",
+      "expected_article": null,
+      "must_refuse": true,
+      "nearest": [
+        {
+          "article": "privacy",
+          "distance": 0.17371482692449103
+        },
+        {
+          "article": "account",
+          "distance": 0.18200654876271039
+        },
+        {
+          "article": "documents",
+          "distance": 0.1860672235488834
+        }
+      ],
+      "ms": 8.283500000061395
+    }
+  ]
+}

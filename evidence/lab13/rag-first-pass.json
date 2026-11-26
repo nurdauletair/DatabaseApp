@@ -1,0 +1,256 @@
+{
+  "created_at": "2026-11-26T13:24:02.407087+05:00",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "dimensions": 384,
+  "chunk_max_chars": 200,
+  "corpus_sha256": "4f3734fc21575aa28309e51b517e2dd073cc3b4a279880354497ad5914cc9157",
+  "threshold": 0.17569968809403247,
+  "llm_evaluated": true,
+  "complete": true,
+  "api_calls": 5,
+  "cases": [
+    {
+      "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+      "expected_article": "documents",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "documents",
+          "distance": 0.1460633786878941
+        },
+        {
+          "article": "account",
+          "distance": 0.15582221746444702
+        },
+        {
+          "article": "children",
+          "distance": 0.16368899778258228
+        }
+      ],
+      "result": {
+        "answer": "Қабылдауға келгенде жеке куәлігіңізді немесе цифрлық құжатыңызды көрсетіңіз.[1] Бұрынғы зерттеу қорытындыларыңыз болса, дәрігерге көрсету үшін өзіңізбен бірге ала келіңіз.[1] Баламен келсеңіз, баланың туу туралы куәлігі және бірге келген заңды өкілдің жеке куәлігі қажет.[3]",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 2,
+            "title": "Қабылдауға қажетті құжаттар",
+            "text": "Қабылдауға келгенде жеке куәлігіңізді немесе цифрлық құжатыңызды көрсетіңіз. Тіркеуші жеке басыңызды тексереді. Бұрынғы зерттеу қорытындылары бар болса, дәрігерге көрсету үшін өзіңізбен бірге ала",
+            "url": "/help/documents/",
+            "distance": 0.146063,
+            "cited": true
+          },
+          {
+            "number": 2,
+            "article_id": 12,
+            "title": "Жеке кабинетке кіру",
+            "text": "Сайтқа кіру үшін өз логиніңіз бен құпиясөзіңізді қолданыңыз. «Қабылдаулар» бөлімінде өзіңізге қолжетімді жазбалар көрсетіледі. Құпиясөзіңізді ешкімге бермеңіз. Кіруде қиындық болса, тіркеушіге",
+            "url": "/help/account/",
+            "distance": 0.155822,
+            "cited": false
+          },
+          {
+            "number": 3,
+            "article_id": 8,
+            "title": "Баламен қабылдауға келу",
+            "text": "Кәмелетке толмаған бала қабылдауға ата-анасымен немесе заңды өкілімен бірге келеді. Баланың туу туралы куәлігін және бірге келген заңды өкілдің жеке куәлігін ала келіңіз. Қосымша құжаттар қажет болса,",
+            "url": "/help/children/",
+            "distance": 0.163689,
+            "cited": true
+          }
+        ],
+        "usage": {
+          "input_tokens": 510,
+          "output_tokens": 91
+        },
+        "llm_called": true,
+        "refused": false
+      },
+      "expected_source_found": true,
+      "refusal_matches": true,
+      "ms": 8949.549082999965
+    },
+    {
+      "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+      "expected_article": "cancellation",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "cancellation",
+          "distance": 0.12947045213335706
+        },
+        {
+          "article": "lateness",
+          "distance": 0.14313478978262284
+        },
+        {
+          "article": "booking",
+          "distance": 0.18481145086151363
+        }
+      ],
+      "result": {
+        "answer": "Қабылдаудан бас тарту немесе уақытын ауыстыру үшін кемінде 2 сағат бұрын тіркеушіге хабарлаңыз.[1]",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 3,
+            "title": "Қабылдаудан бас тарту",
+            "text": "Қабылдаудан бас тарту немесе уақытын ауыстыру үшін тіркеушіге хабарлаңыз. Кемінде 2 сағат бұрын ескертуіңізді сұраймыз. Тіркеуші жазбаның күйін жаңартады немесе басқа бос уақытты ұсынады. Көмекші чат",
+            "url": "/help/cancellation/",
+            "distance": 0.12947,
+            "cited": true
+          },
+          {
+            "number": 2,
+            "article_id": 4,
+            "title": "Қабылдауға кешігу",
+            "text": "Қабылдауға 10 минут ерте келіп, тіркеуден өтіңіз. Бұл құжаттарды тексеруге уақыт береді. Кешігетініңіз белгілі болса, тіркеушіге алдын ала хабарлаңыз. Басқа уақытқа ауыстыру мүмкіндігін тіркеуші бос",
+            "url": "/help/lateness/",
+            "distance": 0.143135,
+            "cited": false
+          }
+        ],
+        "usage": {
+          "input_tokens": 420,
+          "output_tokens": 37
+        },
+        "llm_called": true,
+        "refused": false
+      },
+      "expected_source_found": true,
+      "refusal_matches": true,
+      "ms": 2320.745708000004
+    },
+    {
+      "question": "Емханада төлемді қандай тәсілмен жасаймын?",
+      "expected_article": "payment",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "payment",
+          "distance": 0.17076349258422852
+        },
+        {
+          "article": "account",
+          "distance": 0.18546855449676514
+        },
+        {
+          "article": "cancellation",
+          "distance": 0.19751322269439697
+        }
+      ],
+      "result": {
+        "answer": "Емханада қызмет ақысын теңгемен қолма-қол немесе банк картасымен төлеуге болады. [1] Төлем кассада қабылданады. [1] Төлемнен кейін түбіртек беріледі. [1]",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 5,
+            "title": "Қызмет ақысын төлеу",
+            "text": "Емханада қызмет ақысын теңгемен қолма-қол немесе банк картасымен төлеуге болады. Төлем кассада қабылданады. Төлем жасалғаннан кейін түбіртек беріледі. Қызметтің нақты бағасын төлемге дейін тіркеушіден",
+            "url": "/help/payment/",
+            "distance": 0.170763,
+            "cited": true
+          }
+        ],
+        "usage": {
+          "input_tokens": 327,
+          "output_tokens": 59
+        },
+        "llm_called": true,
+        "refused": false
+      },
+      "expected_source_found": true,
+      "refusal_matches": true,
+      "ms": 1739.5293750000747
+    },
+    {
+      "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+      "expected_article": "hours",
+      "must_refuse": false,
+      "nearest": [
+        {
+          "article": "hours",
+          "distance": 0.15183842182159424
+        },
+        {
+          "article": "cancellation",
+          "distance": 0.19778966903686523
+        },
+        {
+          "article": "privacy",
+          "distance": 0.19854700565338135
+        }
+      ],
+      "result": {
+        "answer": "Емхана жұмыс күндері 08:00-де ашылып, 18:00-де жабылады. [1]",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 6,
+            "title": "Емхананың жұмыс уақыты",
+            "text": "Емхана дүйсенбіден жұмаға дейін 08:00-18:00 аралығында жұмыс істейді. Сенбі күні жұмыс уақыты 09:00-13:00. Жексенбі — демалыс күні. Мереке күндеріндегі жұмыс кестесін тіркеушіден алдын ала нақтылаңыз.",
+            "url": "/help/hours/",
+            "distance": 0.151838,
+            "cited": true
+          }
+        ],
+        "usage": {
+          "input_tokens": 339,
+          "output_tokens": 29
+        },
+        "llm_called": true,
+        "refused": false
+      },
+      "expected_source_found": true,
+      "refusal_matches": true,
+      "ms": 1636.3408749998598
+    },
+    {
+      "question": "Емханада компьютерлік томографтың моделі қандай?",
+      "expected_article": null,
+      "must_refuse": true,
+      "nearest": [
+        {
+          "article": "privacy",
+          "distance": 0.17371482692449103
+        },
+        {
+          "article": "account",
+          "distance": 0.18200654876271039
+        },
+        {
+          "article": "documents",
+          "distance": 0.1860672235488834
+        }
+      ],
+      "result": {
+        "answer": "Білмеймін: анықтамалықта бұл туралы ақпарат жоқ.",
+        "grounded": true,
+        "sources": [
+          {
+            "number": 1,
+            "article_id": 10,
+            "title": "Дербес деректер және көмекші",
+            "text": "Көмекші тек емхананың жарияланған анықтамалығына сүйеніп жауап береді. Ол пациенттердің медициналық жазбаларын оқымайды. Чатқа ЖСН, телефон, диагноз, талдау нәтижелері және басқа жеке медициналық",
+            "url": "/help/privacy/",
+            "distance": 0.173715,
+            "cited": false
+          }
+        ],
+        "usage": {
+          "input_tokens": 315,
+          "output_tokens": 19
+        },
+        "llm_called": true,
+        "refused": true
+      },
+      "expected_source_found": false,
+      "refusal_matches": true,
+      "ms": 1535.1391669998975
+    }
+  ]
+}

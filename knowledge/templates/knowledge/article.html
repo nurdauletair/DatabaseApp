@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title }}{% endblock %}
+{% block content %}<div class="page-head"><div><h1>{{ article.title }}</h1><p class="sub">Емхана анықтамалығы</p></div></div><article class="card knowledge-article">{{ article.text|linebreaks }}</article><p><a href="{% url 'knowledge:ask' %}">← Көмекшіге оралу</a></p>{% endblock %}

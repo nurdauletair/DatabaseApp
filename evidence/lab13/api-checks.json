@@ -1,0 +1,98 @@
+[
+  {
+    "path": "/api/search/",
+    "parameters": {
+      "q": "Общий анализ крови",
+      "method": "vector",
+      "k": 5
+    },
+    "status": 200,
+    "response": {
+      "method": "vector",
+      "ms": 1.019,
+      "results": [
+        {
+          "id": 19,
+          "slug": "blood-count",
+          "name": "Жалпы қан талдауы",
+          "category": "Зертханалық талдау",
+          "price": "2500.00",
+          "dist": 0.122713,
+          "rank": null,
+          "rrf": null
+        },
+        {
+          "id": 31,
+          "slug": "checkup",
+          "name": "Жалпы профилактикалық тексеру",
+          "category": "Алдын алу",
+          "price": "25000.00",
+          "dist": 0.143674,
+          "rank": null,
+          "rrf": null
+        },
+        {
+          "id": 21,
+          "slug": "glucose",
+          "name": "Қандағы глюкоза",
+          "category": "Зертханалық талдау",
+          "price": "1800.00",
+          "dist": 0.152442,
+          "rank": null,
+          "rrf": null
+        },
+        {
+          "id": 15,
+          "slug": "bp-monitor",
+          "name": "Қан қысымын тәуліктік бақылау",
+          "category": "Жүректі тексеру",
+          "price": "13000.00",
+          "dist": 0.161797,
+          "rank": null,
+          "rrf": null
+        },
+        {
+          "id": 22,
+          "slug": "lipids",
+          "name": "Липидтік профиль",
+          "category": "Зертханалық талдау",
+          "price": "5500.00",
+          "dist": 0.169119,
+          "rank": null,
+          "rrf": null
+        }
+      ]
+    }
+  },
+  {
+    "path": "/api/search/",
+    "parameters": {
+      "q": "x",
+      "method": "invalid"
+    },
+    "status": 400,
+    "response": {
+      "method": [
+        "\"invalid\" - дұрыс таңдау емес."
+      ]
+    }
+  },
+  {
+    "path": "/api/search/",
+    "parameters": {
+      "q": "x",
+      "k": 21
+    },
+    "status": 400,
+    "response": {
+      "k": [
+        "Бұл мән 20 немесе одан аз болуы керек."
+      ]
+    }
+  },
+  {
+    "path": "/api/ask/",
+    "question": "blank",
+    "status": 400
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "real_browser": true,
+  "local_url": "http://127.0.0.1:8000",
+  "search": "Russian question finds Kazakh service with vector/hybrid; keyword/fulltext return no result.",
+  "rag_form_and_csrf": true,
+  "source_expanded": true,
+  "source_link_opened": true,
+  "desktop_viewport": [
+    1365,
+    900
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "mobile_document_width": 390,
+  "mobile_viewport_width": 390,
+  "viewport_reset": true,
+  "gpt_calls": 1,
+  "cases": [
+    {
+      "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+      "answer": "Қабылдауға келгенде жеке куәлігіңізді немесе цифрлық құжатыңызды көрсетіңіз.[1] Бұрынғы зерттеу қорытындылары бар болса, оларды дәрігерге көрсету үшін өзіңізбен бірге ала келуге болады.[3] Тіркеуші жеке басыңызды тексереді.[1]",
+      "status": "success",
+      "grounded": true,
+      "input_tokens": 443,
+      "output_tokens": 80,
+      "duration_ms": 6657
+    },
+    {
+      "question": "Емханада компьютерлік томографтың моделі қандай?",
+      "answer": "Білмеймін: анықтамалықта бұл туралы ақпарат жоқ.",
+      "status": "refused",
+      "grounded": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "duration_ms": 14
+    }
+  ]
+}

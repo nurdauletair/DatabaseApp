@@ -18,9 +18,6 @@ Django-приложение для врачей, пациентов и реги�
 cd /Users/nurdaulet/DatabaseApp
 source venv/bin/activate
 brew services start postgresql@17
-git pull --ff-only
-pip install -r requirements.txt
-python manage.py migrate
 python manage.py runserver
 ```
 
@@ -57,6 +54,17 @@ CREATE DATABASE clinic_db OWNER clinic_user;
 `DB_USER=clinic_user`, `DB_PASSWORD` с выбранным паролем,
 `DB_HOST=127.0.0.1`, `DB_PORT=5432`. Право CREATEDB нужно для тестовой базы.
 
+Для 13-й недели сначала установить расширение pgvector для своей версии PostgreSQL
+(инструкция и минимальная установка в [LAB13.md](LAB13.md)). Затем один раз от имени
+локального администратора подготовить расширение и пустой шаблон тестовой базы:
+
+```bash
+python manage.py setup_vectors
+```
+
+Если администратор другой: `python manage.py setup_vectors --admin-user postgres --admin-host 127.0.0.1 --ask-password`.
+Для векторного поиска требуется PostgreSQL; SQLite для этой версии проекта не подходит.
+
 Далее выбрать один способ подготовки данных:
 
 - **Перенести текущие записи и аккаунты:** восстановить копию базы по разделу ниже,
@@ -68,9 +76,12 @@ python manage.py migrate
 python manage.py create_demo_users --credentials-file .local-backups/demo-credentials.txt
 ```
 
-После подготовки базы:
+После подготовки базы один раз подготовить справочник и модель поиска:
 
 ```bash
+python manage.py seed_knowledge
+python manage.py prepare_embeddings
+python manage.py embed_all
 python manage.py check
 python manage.py runserver
 ```
@@ -96,10 +107,13 @@ pg_dump -h 127.0.0.1 -U clinic_user -d clinic_db -Fc -f .local-backups/clinic_db
 сначала добавить инструменты в PATH:
 `export PATH="$(brew --prefix postgresql@17)/bin:$PATH"`.
 Передать файл `clinic_db.dump` лично на другой ноутбук. Затем восстановить его
-в **новую пустую** базу `clinic_db`, созданную выше, до первого `migrate`:
+в **новую пустую** базу `clinic_db`, созданную выше, до первого `migrate`.
+До восстановления уже должны быть установлены pgvector и выполнен `setup_vectors`.
+`--no-comments` позволяет восстанавливать дамп обычной ролью приложения,
+не изменяя комментарий расширения, установленного администратором:
 
 ```bash
-pg_restore -h 127.0.0.1 -U clinic_user -d clinic_db --no-owner --no-privileges --exit-on-error /path/to/clinic_db.dump
+pg_restore -h 127.0.0.1 -U clinic_user -d clinic_db --no-owner --no-privileges --no-comments --exit-on-error /path/to/clinic_db.dump
 python manage.py migrate
 ```
 
@@ -190,3 +204,13 @@ OPENAI_MODEL=gpt-5.4-mini
 и 60% -> 90% на непустой контрольной выборке; 118 тестов пройдены.
 Таблица и разбор: [evidence/lab12/evaluation.md](evidence/lab12/evaluation.md).
 Итоговый PDF: [Мұратов_Нұрдәулет_ЗС12.pdf](reports/Мұратов_Нұрдәулет_ЗС12.pdf).
+
+
+## Қызметтерді іздеу және емхана көмекшісі
+
+13-апта: `/search/` — төрт іздеу тәсілі, `/ask/` — дереккөздері бар анықтамалық көмекші.
+32 синтетикалық қызмет, 12 мақала, жергілікті e5-small (384 өлшем, 200 таңбалық бөліктер), PostgreSQL pgvector.
+Кілт бұрынғы `.env` ішінде қалады. Жүктелген модель мен жеке деректер Git-ке кірмейді.
+Орнату/көшіру, өлшемдер, шектеулер мен қорғау реті: [LAB13.md](LAB13.md).
+Нәтижелер: [evidence/lab13](evidence/lab13), есеп: [13-ЗС PDF](reports/Мұратов_Нұрдәулет_ЗС13.pdf).
+13-аптаның жұмысы негізгі main тармағына біріктірілген. Жариялау пайдаланушы тексеріп, рұқсат бергеннен кейін орындалады.

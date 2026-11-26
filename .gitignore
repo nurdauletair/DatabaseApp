@@ -15,3 +15,7 @@ staticfiles/
 # Additional local environment variants may also contain keys
 .env.*
 !.env.example
+
+# Downloaded model weights are reproducible local assets, never source files.
+*.safetensors
+*.onnx

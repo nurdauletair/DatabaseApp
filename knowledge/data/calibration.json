@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Дәрігер қабылдауына қалай жазыламын?",
+    "relevant_article": "booking",
+    "known": true
+  },
+  {
+    "question": "Келгенде жеке басымды растайтын не әкелемін?",
+    "relevant_article": "documents",
+    "known": true
+  },
+  {
+    "question": "Қабылдауды болдырмау үшін қанша уақыт бұрын ескерту керек?",
+    "relevant_article": "cancellation",
+    "known": true
+  },
+  {
+    "question": "Банк картасымен төлем жасауға бола ма?",
+    "relevant_article": "payment",
+    "known": true
+  },
+  {
+    "question": "Сенбі күні сағат нешеге дейін ашықсыздар?",
+    "relevant_article": "hours",
+    "known": true
+  },
+  {
+    "question": "Балаға қандай құжаттар алып келеміз?",
+    "relevant_article": "children",
+    "known": true
+  },
+  {
+    "question": "Мүгедектер арбасымен келуге мүмкіндік бар ма?",
+    "relevant_article": "accessibility",
+    "known": true
+  },
+  {
+    "question": "Кешігетін болсам кімге хабарлаймын?",
+    "relevant_article": "lateness",
+    "known": true
+  },
+  {
+    "question": "Емхана директорының жеке телефон нөмірі қандай?",
+    "relevant_article": null,
+    "known": false
+  },
+  {
+    "question": "МРТ аппаратының өндірушісі кім?",
+    "relevant_article": null,
+    "known": false
+  },
+  {
+    "question": "Қай дәрігердің жалақысы ең жоғары?",
+    "relevant_article": null,
+    "known": false
+  },
+  {
+    "question": "Алматыдан Астанаға ұшақ билеті қанша тұрады?",
+    "relevant_article": null,
+    "known": false
+  },
+  {
+    "question": "Ғарыш кемесінің отын құрамы қандай?",
+    "relevant_article": null,
+    "known": false
+  },
+  {
+    "question": "Абайдың туған жылы қашан?",
+    "relevant_article": null,
+    "known": false
+  },
+  {
+    "question": "Жердің Күнді айналу жылдамдығы қанша?",
+    "relevant_article": null,
+    "known": false
+  },
+  {
+    "question": "Ноутбуктың жедел жадын қалай ауыстырамын?",
+    "relevant_article": null,
+    "known": false
+  }
+]

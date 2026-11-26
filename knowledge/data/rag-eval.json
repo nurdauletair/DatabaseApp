@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+    "expected_article": "documents",
+    "must_refuse": false
+  },
+  {
+    "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+    "expected_article": "cancellation",
+    "must_refuse": false
+  },
+  {
+    "question": "Емханада төлемді қандай тәсілмен жасаймын?",
+    "expected_article": "payment",
+    "must_refuse": false
+  },
+  {
+    "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+    "expected_article": "hours",
+    "must_refuse": false
+  },
+  {
+    "question": "Емханада компьютерлік томографтың моделі қандай?",
+    "expected_article": null,
+    "must_refuse": true
+  }
+]
