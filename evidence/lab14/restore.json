@@ -1,0 +1,26 @@
+{
+  "local": {
+    "knowledge_service": 32,
+    "knowledge_article": 12,
+    "knowledge_chunk": 23
+  },
+  "cloud": {
+    "knowledge_service": 32,
+    "knowledge_article": 12,
+    "knowledge_chunk": 23
+  },
+  "restored": {
+    "knowledge_service": 32,
+    "knowledge_article": 12,
+    "knowledge_chunk": 23
+  },
+  "dimensions": 384,
+  "null_vectors": [
+    0,
+    0
+  ],
+  "database_bytes": 13358771,
+  "chunk_bytes": 188416,
+  "hnsw_bytes": 57344,
+  "dump_bytes": 207472
+}

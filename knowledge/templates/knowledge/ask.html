@@ -5,7 +5,7 @@
 <div class="knowledge-ask-layout"><div>
 <form method="post" class="card report-form">{% csrf_token %}<div class="field"><label for="id_question">{{ form.question.label }}</label>{{ form.question }}{{ form.question.errors }}</div><p class="muted">Жеке медициналық мәліметтерді жазбаңыз. Жауап анықтамалыққа сүйенеді, медициналық кеңес берілмейді.</p><button type="submit">Жауап алу</button></form>
 {% if error %}<p class="card report-error" role="alert">{{ error }}</p>{% endif %}
-{% if result %}<section class="card rag-result"><h2>Жауап</h2><div class="rag-answer">{{ result.answer|linebreaksbr }}</div>
+{% if result %}<section class="card rag-result"><h2>Жауап</h2>{% if result.cache_hit %}<p class="muted">Жауап Redis кэшінен алынды.</p>{% endif %}<div class="rag-answer">{{ result.answer|linebreaksbr }}</div>
 {% if not result.grounded %}<p class="report-notice" role="alert">Жауаптағы дереккөз сілтемелері тексеруден өтпеді. Ақпаратты төмендегі мақалалардан нақтылаңыз.</p>{% endif %}
 {% if result.sources %}<h3>Дереккөздер</h3>{% for source in result.sources %}<details class="rag-source"><summary>{% if source.cited %}✓ {% endif %}[{{ source.number }}] {{ source.title }}</summary><p>{{ source.text }}</p><a href="{{ source.url }}">Мақаланы толық оқу</a></details>{% endfor %}{% endif %}
 </section>{% endif %}

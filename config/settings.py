@@ -189,7 +189,7 @@ SIMPLE_JWT = {
 }
 
 # Local profiling only; never enable Toolbar or per-query capture in production.
-LAB11_TOOLBAR = DEBUG and PERFORMANCE_LAB and os.environ.get("LAB11_TOOLBAR", "1") == "1"
+LAB11_TOOLBAR = os.environ.get("CLINIC_CLOUD") != "1" and DEBUG and PERFORMANCE_LAB and os.environ.get("LAB11_TOOLBAR", "1") == "1"
 if LAB11_TOOLBAR:
     INSTALLED_APPS += ["debug_toolbar"]
     MIDDLEWARE.insert(0, "debug_toolbar.middleware.DebugToolbarMiddleware")
@@ -239,3 +239,37 @@ RAG_REQUESTS_PER_DAY = 50
 if DATABASES["default"]["ENGINE"] == "django.db.backends.postgresql":
     # A clean pgvector-only template lets the application role remain non-superuser.
     DATABASES["default"]["TEST"] = {"TEMPLATE": os.environ.get("DB_TEST_TEMPLATE", "clinic_vector_template")}
+
+
+# Opt in explicitly so local development and test databases remain separate.
+CLINIC_CLOUD = os.environ.get("CLINIC_CLOUD") == "1"
+RAG_REDIS_URL = os.environ.get("REDIS_URL", "") if CLINIC_CLOUD else ""
+if CLINIC_CLOUD:
+    import sys
+    from django.core.exceptions import ImproperlyConfigured
+    from psycopg.conninfo import conninfo_to_dict
+
+    if "test" in sys.argv[1:]:
+        raise ImproperlyConfigured("Run automated tests with CLINIC_CLOUD=0.")
+    try:
+        cloud = conninfo_to_dict(os.environ["DATABASE_URL"])
+        if not cloud.get("host") or not cloud.get("password"):
+            raise ValueError
+    except Exception:
+        raise ImproperlyConfigured("Check DATABASE_URL in the local environment.") from None
+    DATABASES["default"] = {
+        "ENGINE": "django.db.backends.postgresql",
+        "NAME": cloud.get("dbname", "postgres"),
+        "USER": cloud["user"],
+        "PASSWORD": cloud["password"],
+        "HOST": cloud["host"],
+        "PORT": cloud.get("port", "5432"),
+        "OPTIONS": {
+            "sslmode": "require",
+            "connect_timeout": 10,
+            "options": "-c search_path=public,extensions",
+        },
+    }
+    # The report reader is provisioned separately. Do not connect to the
+    # local report database while serving a cloud session.
+    REPORT_DATABASE = {}

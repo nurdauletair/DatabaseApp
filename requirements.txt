@@ -12,3 +12,5 @@ sqlglot>=30.33,<31
 # 13-ЗС: local CPU embeddings and PostgreSQL vectors (no optional training/GPU extras).
 pgvector==0.5.1
 sentence-transformers==6.3.0
+
+redis>=6,<9

@@ -1,0 +1,184 @@
+{
+  "without_cache": {
+    "summary": {
+      "mean_ms": 2609.0116461000434,
+      "cache_hit": 0,
+      "llm_called": 10,
+      "input_tokens": 3866,
+      "output_tokens": 595
+    },
+    "rows": [
+      {
+        "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+        "ms": 6280.659209000078,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 443,
+        "output_tokens": 81
+      },
+      {
+        "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+        "ms": 3886.556792000192,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 368,
+        "output_tokens": 53
+      },
+      {
+        "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+        "ms": 2006.375625000146,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 339,
+        "output_tokens": 36
+      },
+      {
+        "question": "Дәрігер қабылдауына қалай жазыламын?",
+        "ms": 2179.2011670004285,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 434,
+        "output_tokens": 51
+      },
+      {
+        "question": "Балаға қандай құжаттар алып келеміз?",
+        "ms": 2049.855958999615,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 349,
+        "output_tokens": 78
+      },
+      {
+        "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+        "ms": 2170.2095000000554,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 443,
+        "output_tokens": 81
+      },
+      {
+        "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+        "ms": 1900.9794169996894,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 368,
+        "output_tokens": 51
+      },
+      {
+        "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+        "ms": 1807.6928749997023,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 339,
+        "output_tokens": 35
+      },
+      {
+        "question": "Дәрігер қабылдауына қалай жазыламын?",
+        "ms": 1824.8656670002674,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 434,
+        "output_tokens": 49
+      },
+      {
+        "question": "Балаға қандай құжаттар алып келеміз?",
+        "ms": 1983.7202500002604,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 349,
+        "output_tokens": 80
+      }
+    ]
+  },
+  "with_cache": {
+    "summary": {
+      "mean_ms": 1707.0392250998339,
+      "cache_hit": 5,
+      "llm_called": 5,
+      "input_tokens": 1933,
+      "output_tokens": 289
+    },
+    "rows": [
+      {
+        "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+        "ms": 2559.927416999926,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 443,
+        "output_tokens": 80
+      },
+      {
+        "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+        "ms": 2319.071084000825,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 368,
+        "output_tokens": 54
+      },
+      {
+        "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+        "ms": 2379.538125000181,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 339,
+        "output_tokens": 28
+      },
+      {
+        "question": "Дәрігер қабылдауына қалай жазыламын?",
+        "ms": 2116.899000000558,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 434,
+        "output_tokens": 49
+      },
+      {
+        "question": "Балаға қандай құжаттар алып келеміз?",
+        "ms": 2549.872083000082,
+        "cache_hit": false,
+        "llm_called": true,
+        "input_tokens": 349,
+        "output_tokens": 78
+      },
+      {
+        "question": "Қабылдауға өзіммен бірге қандай құжат алуым керек?",
+        "ms": 743.4433329999592,
+        "cache_hit": true,
+        "llm_called": false,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "Қабылдаудан неше сағат бұрын бас тартуға болады?",
+        "ms": 728.3767499993701,
+        "cache_hit": true,
+        "llm_called": false,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "Жұмыс күндері емхана нешеде ашылып, нешеде жабылады?",
+        "ms": 727.0026249989314,
+        "cache_hit": true,
+        "llm_called": false,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "Дәрігер қабылдауына қалай жазыламын?",
+        "ms": 2187.973833999422,
+        "cache_hit": true,
+        "llm_called": false,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "Балаға қандай құжаттар алып келеміз?",
+        "ms": 758.2879999990837,
+        "cache_hit": true,
+        "llm_called": false,
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    ]
+  }
+}
